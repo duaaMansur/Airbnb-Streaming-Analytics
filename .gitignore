@@ -1,2 +1,4 @@
 # Ignore Python virtual environment
 env/
+config.bat
+node_modules

@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 from confluent_kafka import Producer
 import json
 import time
